@@ -40,7 +40,7 @@ body { background-color: var(--bg-principal); color: var(--text-principal); disp
 /* --- VISTA LOGIN --- */
 .login-screen {
     position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
-    background-image: linear-gradient(120deg, rgba(45, 8, 8, 0.82) 0%, rgba(74, 14, 14, 0.55) 55%, rgba(74, 14, 14, 0.35) 100%), url('fondo-kardex.jpg');
+    background-image: linear-gradient(120deg, rgba(45, 8, 8, 0.82) 0%, rgba(74, 14, 14, 0.55) 55%, rgba(74, 14, 14, 0.35) 100%), url('fondo-almacen.jpg');
     background-size: cover;
     background-position: center;
     display: flex; align-items: center; z-index: 9999;
